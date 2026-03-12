@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>House Price Prediction</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#4facfe,#00f2fe);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0px 5px 15px rgba(0,0,0,0.3);
+text-align:center;
+width:350px;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid gray;
+}
+
+button{
+padding:10px 20px;
+background:#28a745;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#218838;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Polynomial Regression</h2>
+
+<h3>House Price Prediction</h3>
+
+<form method="POST">
+
+<input type="number" name="area" step="any" placeholder="Enter Area (sq ft)" required>
+
+<br>
+
+<button type="submit">Predict Price</button>
+
+</form>
+
+{% if prediction is not none %}
+
+<h3>Predicted Price: ₹ {{prediction}}</h3>
+
+{% endif %}
+
+</div>
+
+</body>
+
+</html>

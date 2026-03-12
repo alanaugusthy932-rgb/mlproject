@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ML Models</title>
+</head>
+
+<body>
+
+    <h2>Machine Learning Models</h2>
+
+    <form action="/predict" method="post">
+
+        <select name="model">
+
+            <option value="slr">Simple Linear Regression</option>
+            <option value="mlr">Multiple Linear Regression</option>
+            <option value="poly">Polynomial Regression</option>
+            <option value="knn">KNN</option>
+            <option value="logistic">Logistic Regression</option>
+
+        </select>
+
+        <br><br>
+
+        Area:
+        <input type="text" name="area"><br><br>
+
+        Bedrooms:
+        <input type="text" name="bedrooms"><br><br>
+
+        Hours Studied:
+        <input type="text" name="hours"><br><br>
+
+        Attendance:
+        <input type="text" name="attendance"><br><br>
+
+        <button type="submit">Predict</button>
+
+    </form>
+
+    <h3>Result: {{prediction}}</h3>
+
+</body>
+
+</html>

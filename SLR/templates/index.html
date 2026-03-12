@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+</head>
+<body style="font-family: Arial; text-align:center; padding:40px;">
+
+    <h1>🏠 House Price Prediction System</h1>
+
+    <p>
+        This application predicts the <b>price of a house</b> based on
+        its <b>area (in square feet)</b> using Machine Learning.
+    </p>
+
+    <hr>
+
+    <h3>Training Data Used</h3>
+
+    <table border="1" align="center" cellpadding="8">
+        <tr>
+            <th>Area (sq.ft)</th>
+            <th>Price (Lakhs)</th>
+        </tr>
+        <tr><td>800</td><td>40</td></tr>
+        <tr><td>1000</td><td>50</td></tr>
+        <tr><td>1200</td><td>60</td></tr>
+        <tr><td>1500</td><td>75</td></tr>
+        <tr><td>1800</td><td>90</td></tr>
+    </table>
+
+    <hr>
+
+    <h3>Enter Area of the House</h3>
+
+    <form method="POST">
+        <input type="number" name="area" placeholder="Enter area in sq.ft" required>
+        <br><br>
+        <button type="submit">Predict Price</button>
+    </form>
+
+    {% if prediction %}
+        <h2 style="color:green;">
+            Predicted Price: ₹ {{ prediction }} Lakhs
+        </h2>
+    {% endif %}
+
+</body>
+</html>
